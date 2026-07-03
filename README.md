@@ -29,7 +29,8 @@ It analyzes GitHub developers and generates useful insights including:
 ## Installation
 
 bash
-git clone https://github.com/YOUR_USERNAME/DevDNA-AI.git
+git clone
+https://github.com/ala-codes07/DevDNA-AI
 
 cd DevDNA-AI
 
