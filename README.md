@@ -29,9 +29,9 @@ It analyzes GitHub developers and generates useful insights including:
 ## Installation
 
 bash
-git clone https://github.com/YOUR_USERNAME/DevDNA.git
+git clone https://github.com/YOUR_USERNAME/DevDNA-AI.git
 
-cd DevDNA
+cd DevDNA-AI
 
 pip install -r requirements.txt
 
